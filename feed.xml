@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-11-20T14:59:44Z</ns0:updated>
+  <ns0:updated>2026-11-21T14:23:03Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>When Your Display Bottlenecks Your Network Speed by 75 Percent</ns0:title>
+    <ns0:id>urn:uuid:8cf86a908864170eb06efc3985150910</ns0:id>
+    <ns0:link rel="alternate" href="https://blog.tymscar.com/posts/studiodisplayethernet/" />
+    <ns0:summary>A surprising hardware quirk revealed that a monitor setup was throttling network download speeds by 75 percent. Here is a look at this unexpected tech bottleneck.</ns0:summary>
+    <ns0:published>2026-11-21T00:00:00Z</ns0:published>
+    <ns0:updated>2026-11-21T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>AI Meets Retro Computing with ClawDOS</ns0:title>
+    <ns0:id>urn:uuid:cd1de93bb6fbb4e5f592e36cdf5aa5df</ns0:id>
+    <ns0:link rel="alternate" href="http://ricapar.net/ClawDOS/" />
+    <ns0:summary>Ever wanted an AI coding assistant running on vintage software? ClawDOS brings modern artificial intelligence capabilities directly to the classic DOS command line.</ns0:summary>
+    <ns0:published>2026-11-21T00:00:00Z</ns0:published>
+    <ns0:updated>2026-11-21T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>Realities of AI Integration: Why llms.txt and MCP Fell Short</ns0:title>
     <ns0:id>urn:uuid:7b775573d672720ec1f97d9cbaca7ca1</ns0:id>

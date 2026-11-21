@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-11-20T14:59:44Z",
-  "count": 161,
+  "generated": "2026-11-21T14:23:03Z",
+  "count": 163,
   "posts": [
+    {
+      "title": "When Your Display Bottlenecks Your Network Speed by 75 Percent",
+      "date": "2026-11-21",
+      "tags": [
+        "hardware",
+        "networking",
+        "tech",
+        "monitors"
+      ],
+      "summary": "A surprising hardware quirk revealed that a monitor setup was throttling network download speeds by 75 percent. Here is a look at this unexpected tech bottleneck.",
+      "source_url": "https://blog.tymscar.com/posts/studiodisplayethernet/",
+      "source_title": "My Monitor Was Cutting My Download Speed by 75%",
+      "slug": "2026-11-21-when-your-display-bottlenecks-your-network-speed-by-75-percent",
+      "file": "posts/2026-11-21-when-your-display-bottlenecks-your-network-speed-by-75-percent.md"
+    },
+    {
+      "title": "AI Meets Retro Computing with ClawDOS",
+      "date": "2026-11-21",
+      "tags": [
+        "ai",
+        "coding",
+        "dos",
+        "retro"
+      ],
+      "summary": "Ever wanted an AI coding assistant running on vintage software? ClawDOS brings modern artificial intelligence capabilities directly to the classic DOS command line.",
+      "source_url": "http://ricapar.net/ClawDOS/",
+      "source_title": "ClawDOS – An AI coding agent for DOS",
+      "slug": "2026-11-21-ai-meets-retro-computing-with-clawdos",
+      "file": "posts/2026-11-21-ai-meets-retro-computing-with-clawdos.md"
+    },
     {
       "title": "Realities of AI Integration: Why llms.txt and MCP Fell Short",
       "date": "2026-11-20",
