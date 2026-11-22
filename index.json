@@ -3,9 +3,40 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-11-21T14:23:03Z",
-  "count": 163,
+  "generated": "2026-11-22T14:14:07Z",
+  "count": 165,
   "posts": [
+    {
+      "title": "BlackBerry Releases Secure Browser for Windows Users",
+      "date": "2026-11-22",
+      "tags": [
+        "blackberry",
+        "browser",
+        "windows",
+        "security",
+        "tech"
+      ],
+      "summary": "BlackBerry has launched BlackBerry Access, a new secure browser for Windows aimed at safe browsing and secure communications.",
+      "source_url": "https://www.blackberry.com/en/secure-communications/insights/blog/introducing-blackberry-access-secure-browser-windows",
+      "source_title": "Blackberry releases secure browser for Windows",
+      "slug": "2026-11-22-blackberry-releases-secure-browser-for-windows-users",
+      "file": "posts/2026-11-22-blackberry-releases-secure-browser-for-windows-users.md"
+    },
+    {
+      "title": "Anthropic Power Grid Breakdown: 2028 Energy Projections",
+      "date": "2026-11-22",
+      "tags": [
+        "ai",
+        "anthropic",
+        "energy",
+        "infrastructure"
+      ],
+      "summary": "A new breakdown reveals how Anthropic will power its AI infrastructure by 2028, showing heavy reliance on natural gas and coal.",
+      "source_url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
+      "source_title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
+      "slug": "2026-11-22-anthropic-power-grid-breakdown-2028-energy-projections",
+      "file": "posts/2026-11-22-anthropic-power-grid-breakdown-2028-energy-projections.md"
+    },
     {
       "title": "When Your Display Bottlenecks Your Network Speed by 75 Percent",
       "date": "2026-11-21",

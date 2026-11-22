@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-11-21T14:23:03Z</ns0:updated>
+  <ns0:updated>2026-11-22T14:14:07Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>BlackBerry Releases Secure Browser for Windows Users</ns0:title>
+    <ns0:id>urn:uuid:65ec871af9140ff9264e67dc6341b598</ns0:id>
+    <ns0:link rel="alternate" href="https://www.blackberry.com/en/secure-communications/insights/blog/introducing-blackberry-access-secure-browser-windows" />
+    <ns0:summary>BlackBerry has launched BlackBerry Access, a new secure browser for Windows aimed at safe browsing and secure communications.</ns0:summary>
+    <ns0:published>2026-11-22T00:00:00Z</ns0:published>
+    <ns0:updated>2026-11-22T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>Anthropic Power Grid Breakdown: 2028 Energy Projections</ns0:title>
+    <ns0:id>urn:uuid:a150f097a9c5f2f749a130bb320c192b</ns0:id>
+    <ns0:link rel="alternate" href="https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/" />
+    <ns0:summary>A new breakdown reveals how Anthropic will power its AI infrastructure by 2028, showing heavy reliance on natural gas and coal.</ns0:summary>
+    <ns0:published>2026-11-22T00:00:00Z</ns0:published>
+    <ns0:updated>2026-11-22T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>When Your Display Bottlenecks Your Network Speed by 75 Percent</ns0:title>
     <ns0:id>urn:uuid:8cf86a908864170eb06efc3985150910</ns0:id>
