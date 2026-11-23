@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-11-22T14:14:07Z</ns0:updated>
+  <ns0:updated>2026-11-23T17:33:57Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Super Nintendo Gets Wi-Fi With Custom Wireless Network Adapter</ns0:title>
+    <ns0:id>urn:uuid:f64c1fe9b32ef446dc72c864c1e02b1f</ns0:id>
+    <ns0:link rel="alternate" href="https://boland.dev/snet/" />
+    <ns0:summary>A retro hardware hack brings modern wireless networking to the classic Super Nintendo console.</ns0:summary>
+    <ns0:published>2026-11-23T00:00:00Z</ns0:published>
+    <ns0:updated>2026-11-23T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>Ladybird Web Browser Engine Reaches Official Alpha Release</ns0:title>
+    <ns0:id>urn:uuid:2920ba69066ecc8678ccc20cbe9fc911</ns0:id>
+    <ns0:link rel="alternate" href="https://ladybird.org/posts/alpha/" />
+    <ns0:summary>The independent web browser project Ladybird has officially launched its alpha build, marking a major milestone for open-source engine development.</ns0:summary>
+    <ns0:published>2026-11-23T00:00:00Z</ns0:published>
+    <ns0:updated>2026-11-23T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>BlackBerry Releases Secure Browser for Windows Users</ns0:title>
     <ns0:id>urn:uuid:65ec871af9140ff9264e67dc6341b598</ns0:id>

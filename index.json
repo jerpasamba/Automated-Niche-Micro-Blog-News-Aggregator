@@ -3,9 +3,40 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-11-22T14:14:07Z",
-  "count": 165,
+  "generated": "2026-11-23T17:33:57Z",
+  "count": 167,
   "posts": [
+    {
+      "title": "Super Nintendo Gets Wi-Fi With Custom Wireless Network Adapter",
+      "date": "2026-11-23",
+      "tags": [
+        "hardware",
+        "snes",
+        "networking",
+        "retro",
+        "maker"
+      ],
+      "summary": "A retro hardware hack brings modern wireless networking to the classic Super Nintendo console.",
+      "source_url": "https://boland.dev/snet/",
+      "source_title": "Building a wireless network adapter for the Super Nintendo",
+      "slug": "2026-11-23-super-nintendo-gets-wi-fi-with-custom-wireless-network-adapter",
+      "file": "posts/2026-11-23-super-nintendo-gets-wi-fi-with-custom-wireless-network-adapter.md"
+    },
+    {
+      "title": "Ladybird Web Browser Engine Reaches Official Alpha Release",
+      "date": "2026-11-23",
+      "tags": [
+        "ladybird",
+        "browser",
+        "opensource",
+        "web"
+      ],
+      "summary": "The independent web browser project Ladybird has officially launched its alpha build, marking a major milestone for open-source engine development.",
+      "source_url": "https://ladybird.org/posts/alpha/",
+      "source_title": "Ladybird Is Now in Alpha",
+      "slug": "2026-11-23-ladybird-web-browser-engine-reaches-official-alpha-release",
+      "file": "posts/2026-11-23-ladybird-web-browser-engine-reaches-official-alpha-release.md"
+    },
     {
       "title": "BlackBerry Releases Secure Browser for Windows Users",
       "date": "2026-11-22",
