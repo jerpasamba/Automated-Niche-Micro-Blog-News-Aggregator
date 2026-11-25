@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-11-23T17:33:57Z</ns0:updated>
+  <ns0:updated>2026-11-25T17:02:01Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Unverified Rumors Suggest AI Labs Could Have Solved Factoring in P</ns0:title>
+    <ns0:id>urn:uuid:668229e17b94f054dc58bac89cbc87bb</ns0:id>
+    <ns0:link rel="alternate" href="https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/" />
+    <ns0:summary>Tech communities are buzzing with rumors that major AI labs may have discovered a way to perform integer factorization in polynomial time.</ns0:summary>
+    <ns0:published>2026-11-25T00:00:00Z</ns0:published>
+    <ns0:updated>2026-11-25T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>GitHub Investigates Service Degradation Across Its Platform</ns0:title>
+    <ns0:id>urn:uuid:5ccfb916e837f6aa11794e9ffdaefa6c</ns0:id>
+    <ns0:link rel="alternate" href="https://www.githubstatus.com/incidents/qn8mfv6q5hlx" />
+    <ns0:summary>Developers may encounter issues today as GitHub actively investigates degraded performance affecting multiple platform products.</ns0:summary>
+    <ns0:published>2026-11-25T00:00:00Z</ns0:published>
+    <ns0:updated>2026-11-25T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>Super Nintendo Gets Wi-Fi With Custom Wireless Network Adapter</ns0:title>
     <ns0:id>urn:uuid:f64c1fe9b32ef446dc72c864c1e02b1f</ns0:id>

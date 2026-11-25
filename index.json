@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-11-23T17:33:57Z",
-  "count": 167,
+  "generated": "2026-11-25T17:02:01Z",
+  "count": 169,
   "posts": [
+    {
+      "title": "Unverified Rumors Suggest AI Labs Could Have Solved Factoring in P",
+      "date": "2026-11-25",
+      "tags": [
+        "ai",
+        "cryptography",
+        "math",
+        "tech"
+      ],
+      "summary": "Tech communities are buzzing with rumors that major AI labs may have discovered a way to perform integer factorization in polynomial time.",
+      "source_url": "https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/",
+      "source_title": "Rumors swirling that labs might have cracked Factoring in P",
+      "slug": "2026-11-25-unverified-rumors-suggest-ai-labs-could-have-solved-factoring-in",
+      "file": "posts/2026-11-25-unverified-rumors-suggest-ai-labs-could-have-solved-factoring-in.md"
+    },
+    {
+      "title": "GitHub Investigates Service Degradation Across Its Platform",
+      "date": "2026-11-25",
+      "tags": [
+        "github",
+        "outage",
+        "developer",
+        "tech"
+      ],
+      "summary": "Developers may encounter issues today as GitHub actively investigates degraded performance affecting multiple platform products.",
+      "source_url": "https://www.githubstatus.com/incidents/qn8mfv6q5hlx",
+      "source_title": "Investigating degraded experiences across GitHub products",
+      "slug": "2026-11-25-github-investigates-service-degradation-across-its-platform",
+      "file": "posts/2026-11-25-github-investigates-service-degradation-across-its-platform.md"
+    },
     {
       "title": "Super Nintendo Gets Wi-Fi With Custom Wireless Network Adapter",
       "date": "2026-11-23",
