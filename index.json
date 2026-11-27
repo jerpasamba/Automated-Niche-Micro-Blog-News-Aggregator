@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-11-26T16:32:02Z",
-  "count": 169,
+  "generated": "2026-11-27T16:29:28Z",
+  "count": 171,
   "posts": [
+    {
+      "title": "US Air Force Cloud Computing Platform Suffers Security Hack",
+      "date": "2026-11-27",
+      "tags": [
+        "cybersecurity",
+        "cloud",
+        "defense",
+        "security"
+      ],
+      "summary": "The US Air Force's cloud computing platform has reportedly been hacked, raising fresh cybersecurity concerns around critical defense infrastructure.",
+      "source_url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
+      "source_title": "US Air Force's cloud computing platform hacked",
+      "slug": "2026-11-27-us-air-force-cloud-computing-platform-suffers-security-hack",
+      "file": "posts/2026-11-27-us-air-force-cloud-computing-platform-suffers-security-hack.md"
+    },
+    {
+      "title": "California and New York Set to Enforce New Age Gating Rules Next Year",
+      "date": "2026-11-27",
+      "tags": [
+        "policy",
+        "tech",
+        "privacy",
+        "regulation"
+      ],
+      "summary": "Major regulatory shifts are coming for web platforms as California and New York prepare to enforce new age gating rules starting in the new year.",
+      "source_url": "https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year",
+      "source_title": "New York and California age gating rules go into effect in the new year",
+      "slug": "2026-11-27-california-and-new-york-set-to-enforce-new-age-gating-rules-next",
+      "file": "posts/2026-11-27-california-and-new-york-set-to-enforce-new-age-gating-rules-next.md"
+    },
     {
       "title": "Unverified Rumors Suggest AI Labs Could Have Solved Factoring in P",
       "date": "2026-11-25",
