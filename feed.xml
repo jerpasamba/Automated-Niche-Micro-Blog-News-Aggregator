@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-11-27T16:29:28Z</ns0:updated>
+  <ns0:updated>2026-11-28T15:13:21Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Reprogram Native Apps Live with Clojure and AI</ns0:title>
+    <ns0:id>urn:uuid:f8fc726e31406c6667be8f6201655a26</ns0:id>
+    <ns0:link rel="alternate" href="https://github.com/RiccardoSottini/AffrescoUI" />
+    <ns0:summary>AffrescoUI brings Emacs-inspired live editing to native apps, enabling developers or AI tools to modify running code using Clojure.</ns0:summary>
+    <ns0:published>2026-11-28T00:00:00Z</ns0:published>
+    <ns0:updated>2026-11-28T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>Explore the New AI Physics Breakthrough Simulator</ns0:title>
+    <ns0:id>urn:uuid:03b299ccdda3bb88731959a7ed580744</ns0:id>
+    <ns0:link rel="alternate" href="https://pages.ethanmdavidson.com/ai-physics-breakthrough" />
+    <ns0:summary>Check out the Physics Breakthrough Simulator, a new interactive web project exploring AI-driven physics modeling.</ns0:summary>
+    <ns0:published>2026-11-28T00:00:00Z</ns0:published>
+    <ns0:updated>2026-11-28T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>US Air Force Cloud Computing Platform Suffers Security Hack</ns0:title>
     <ns0:id>urn:uuid:1221b50f078b7f55348a404979e4dd4c</ns0:id>

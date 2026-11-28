@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-11-27T16:29:28Z",
-  "count": 171,
+  "generated": "2026-11-28T15:13:21Z",
+  "count": 173,
   "posts": [
+    {
+      "title": "Reprogram Native Apps Live with Clojure and AI",
+      "date": "2026-11-28",
+      "tags": [
+        "clojure",
+        "ai",
+        "programming",
+        "devtools"
+      ],
+      "summary": "AffrescoUI brings Emacs-inspired live editing to native apps, enabling developers or AI tools to modify running code using Clojure.",
+      "source_url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source_title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "slug": "2026-11-28-reprogram-native-apps-live-with-clojure-and-ai",
+      "file": "posts/2026-11-28-reprogram-native-apps-live-with-clojure-and-ai.md"
+    },
+    {
+      "title": "Explore the New AI Physics Breakthrough Simulator",
+      "date": "2026-11-28",
+      "tags": [
+        "ai",
+        "physics",
+        "simulation",
+        "tech"
+      ],
+      "summary": "Check out the Physics Breakthrough Simulator, a new interactive web project exploring AI-driven physics modeling.",
+      "source_url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "source_title": "Physics Breakthrough Simulator",
+      "slug": "2026-11-28-explore-the-new-ai-physics-breakthrough-simulator",
+      "file": "posts/2026-11-28-explore-the-new-ai-physics-breakthrough-simulator.md"
+    },
     {
       "title": "US Air Force Cloud Computing Platform Suffers Security Hack",
       "date": "2026-11-27",
