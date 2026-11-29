@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-11-28T15:13:21Z",
-  "count": 173,
+  "generated": "2026-11-29T15:14:05Z",
+  "count": 175,
   "posts": [
+    {
+      "title": "Google Account Banned Over Gemini AI Usage Sparks Online Discussion",
+      "date": "2026-11-29",
+      "tags": [
+        "ai",
+        "google",
+        "gemini",
+        "tech"
+      ],
+      "summary": "A recent viral post reveals a user losing access to their Google account following Gemini usage. The incident is raising fresh concerns among developers and AI enthusiasts.",
+      "source_url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "source_title": "Google account banned due to Gemini usage",
+      "slug": "2026-11-29-google-account-banned-over-gemini-ai-usage-sparks-online-discuss",
+      "file": "posts/2026-11-29-google-account-banned-over-gemini-ai-usage-sparks-online-discuss.md"
+    },
+    {
+      "title": "Free Browser-Based PDF Editor Makes Quick Document Edits Easy",
+      "date": "2026-11-29",
+      "tags": [
+        "pdf",
+        "productivity",
+        "web",
+        "tools"
+      ],
+      "summary": "Pdfbop is a new free web tool that lets you edit PDF files directly in your browser without installing software.",
+      "source_url": "https://pdfbop.com/",
+      "source_title": "Show HN: A free online PDF editor that runs in the browser",
+      "slug": "2026-11-29-free-browser-based-pdf-editor-makes-quick-document-edits-easy",
+      "file": "posts/2026-11-29-free-browser-based-pdf-editor-makes-quick-document-edits-easy.md"
+    },
     {
       "title": "Reprogram Native Apps Live with Clojure and AI",
       "date": "2026-11-28",

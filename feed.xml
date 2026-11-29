@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-11-28T15:13:21Z</ns0:updated>
+  <ns0:updated>2026-11-29T15:14:05Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Google Account Banned Over Gemini AI Usage Sparks Online Discussion</ns0:title>
+    <ns0:id>urn:uuid:7dd830ce1b9f698e22259913d628b252</ns0:id>
+    <ns0:link rel="alternate" href="https://twitter.com/complex_maths/status/2126864616538165581" />
+    <ns0:summary>A recent viral post reveals a user losing access to their Google account following Gemini usage. The incident is raising fresh concerns among developers and AI enthusiasts.</ns0:summary>
+    <ns0:published>2026-11-29T00:00:00Z</ns0:published>
+    <ns0:updated>2026-11-29T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>Free Browser-Based PDF Editor Makes Quick Document Edits Easy</ns0:title>
+    <ns0:id>urn:uuid:6a85f1a41a51419b59346f34b60cd59b</ns0:id>
+    <ns0:link rel="alternate" href="https://pdfbop.com/" />
+    <ns0:summary>Pdfbop is a new free web tool that lets you edit PDF files directly in your browser without installing software.</ns0:summary>
+    <ns0:published>2026-11-29T00:00:00Z</ns0:published>
+    <ns0:updated>2026-11-29T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>Reprogram Native Apps Live with Clojure and AI</ns0:title>
     <ns0:id>urn:uuid:f8fc726e31406c6667be8f6201655a26</ns0:id>
