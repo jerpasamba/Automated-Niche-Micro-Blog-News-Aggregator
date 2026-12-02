@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-11-30T18:35:54Z",
-  "count": 175,
+  "generated": "2026-12-02T01:27:19Z",
+  "count": 177,
   "posts": [
+    {
+      "title": "Gamers Help Map Gut Bacteria Linked to Inflammatory Bowel Disease",
+      "date": "2026-12-02",
+      "tags": [
+        "gaming",
+        "biotech",
+        "crowdsourcing",
+        "science"
+      ],
+      "summary": "Millions of gamers helped researchers pinpoint gut bacteria linked to inflammatory bowel disease by playing an interactive citizen-science mini-game.",
+      "source_url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "source_title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "slug": "2026-12-02-gamers-help-map-gut-bacteria-linked-to-inflammatory-bowel-diseas",
+      "file": "posts/2026-12-02-gamers-help-map-gut-bacteria-linked-to-inflammatory-bowel-diseas.md"
+    },
+    {
+      "title": "Caveling-2-Mini Launch: Fine-Tuned Inkling-2-Mini Model Released",
+      "date": "2026-12-02",
+      "tags": [
+        "ai",
+        "models",
+        "finetuning",
+        "tech"
+      ],
+      "summary": "Discover Caveling-2-Mini, a fresh model variant created through targeted post-training and fine-tuning of Inkling-2-Mini.",
+      "source_url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "source_title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "slug": "2026-12-02-caveling-2-mini-launch-fine-tuned-inkling-2-mini-model-released",
+      "file": "posts/2026-12-02-caveling-2-mini-launch-fine-tuned-inkling-2-mini-model-released.md"
+    },
     {
       "title": "Google Account Banned Over Gemini AI Usage Sparks Online Discussion",
       "date": "2026-11-29",
