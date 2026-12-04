@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-03T06:28:57Z</ns0:updated>
+  <ns0:updated>2026-12-04T14:27:14Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Unsubmitted Web Forms Can Leak Your Sensitive Personal Data</ns0:title>
+    <ns0:id>urn:uuid:b4d17ef3afd310dd0a772c86cd034933</ns0:id>
+    <ns0:link rel="alternate" href="https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/" />
+    <ns0:summary>Think your info is safe if you abandon a web form? Research shows online forms can harvest data even before you click submit.</ns0:summary>
+    <ns0:published>2026-12-04T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-04T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>Delayed GCP Alert Leads to Shocking 76K Dollar Vertex AI Bill</ns0:title>
+    <ns0:id>urn:uuid:4de7c4f8aa15c7fd35e2ba93c46b2aeb</ns0:id>
+    <ns0:link rel="alternate" href="https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/" />
+    <ns0:summary>A developer shared a cautionary cloud tale after Google Cloud Platform reportedly delayed a budget notification by ten hours, leading to a massive $76,000 bill.</ns0:summary>
+    <ns0:published>2026-12-04T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-04T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>Gamers Help Map Gut Bacteria Linked to Inflammatory Bowel Disease</ns0:title>
     <ns0:id>urn:uuid:bd388f2b8fd92789fe0ed605507129e5</ns0:id>
