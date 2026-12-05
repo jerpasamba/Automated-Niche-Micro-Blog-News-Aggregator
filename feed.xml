@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-04T14:27:14Z</ns0:updated>
+  <ns0:updated>2026-12-05T15:17:54Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Claude Blocks Queries About Anthropic CEO Wife</ns0:title>
+    <ns0:id>urn:uuid:fd1233d35c01b98216f2513e7f5a5190</ns0:id>
+    <ns0:link rel="alternate" href="https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/" />
+    <ns0:summary>Users noticed that Claude refuses to provide information regarding Dario Amodei's wife, sparking online discussions about AI privacy guardrails.</ns0:summary>
+    <ns0:published>2026-12-05T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-05T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>Animated Cat Password Generator Makes Security Fun</ns0:title>
+    <ns0:id>urn:uuid:189216d2c559ab1106802e9eebbcb4fc</ns0:id>
+    <ns0:link rel="alternate" href="https://www.catpassword.com" />
+    <ns0:summary>Need a fresh password? Let an animated cat craft your next secure string in this whimsical side project.</ns0:summary>
+    <ns0:published>2026-12-05T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-05T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>Unsubmitted Web Forms Can Leak Your Sensitive Personal Data</ns0:title>
     <ns0:id>urn:uuid:b4d17ef3afd310dd0a772c86cd034933</ns0:id>
