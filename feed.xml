@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-05T15:17:54Z</ns0:updated>
+  <ns0:updated>2026-12-06T15:23:18Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Intel Confirms Unfixable Hyper-Threading Vulnerability in Recent CPUs</ns0:title>
+    <ns0:id>urn:uuid:80bcee8526330f2a3d8c887317bd1798</ns0:id>
+    <ns0:link rel="alternate" href="https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m" />
+    <ns0:summary>Intel has verified a hardware-level Hyper-Threading vulnerability affecting Alder Lake, Raptor Lake, and Meteor Lake processors.</ns0:summary>
+    <ns0:published>2026-12-06T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-06T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>Fixing Bad Design Patterns in LLM User Interfaces</ns0:title>
+    <ns0:id>urn:uuid:fb91fcc4334c4b3cf8ce8e497895662f</ns0:id>
+    <ns0:link rel="alternate" href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb" />
+    <ns0:summary>A trending guide highlighting common LLM UI design smells is sparking developer discussions on building better user experiences for AI apps.</ns0:summary>
+    <ns0:published>2026-12-06T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-06T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>Claude Blocks Queries About Anthropic CEO Wife</ns0:title>
     <ns0:id>urn:uuid:fd1233d35c01b98216f2513e7f5a5190</ns0:id>

@@ -3,9 +3,40 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-12-05T15:17:54Z",
-  "count": 181,
+  "generated": "2026-12-06T15:23:18Z",
+  "count": 183,
   "posts": [
+    {
+      "title": "Intel Confirms Unfixable Hyper-Threading Vulnerability in Recent CPUs",
+      "date": "2026-12-06",
+      "tags": [
+        "intel",
+        "hardware",
+        "cpu",
+        "security",
+        "tech"
+      ],
+      "summary": "Intel has verified a hardware-level Hyper-Threading vulnerability affecting Alder Lake, Raptor Lake, and Meteor Lake processors.",
+      "source_url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "source_title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "slug": "2026-12-06-intel-confirms-unfixable-hyper-threading-vulnerability-in-recent",
+      "file": "posts/2026-12-06-intel-confirms-unfixable-hyper-threading-vulnerability-in-recent.md"
+    },
+    {
+      "title": "Fixing Bad Design Patterns in LLM User Interfaces",
+      "date": "2026-12-06",
+      "tags": [
+        "ai",
+        "ux",
+        "design",
+        "llm"
+      ],
+      "summary": "A trending guide highlighting common LLM UI design smells is sparking developer discussions on building better user experiences for AI apps.",
+      "source_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source_title": "LLM UI Smells and How to Avoid Them",
+      "slug": "2026-12-06-fixing-bad-design-patterns-in-llm-user-interfaces",
+      "file": "posts/2026-12-06-fixing-bad-design-patterns-in-llm-user-interfaces.md"
+    },
     {
       "title": "Claude Blocks Queries About Anthropic CEO Wife",
       "date": "2026-12-05",
