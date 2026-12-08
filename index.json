@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-12-07T18:40:08Z",
-  "count": 185,
+  "generated": "2026-12-08T17:48:56Z",
+  "count": 187,
   "posts": [
+    {
+      "title": "LibreOffice Surges With Record Downloads and Financial Support",
+      "date": "2026-12-08",
+      "tags": [
+        "opensource",
+        "libreoffice",
+        "software",
+        "tech"
+      ],
+      "summary": "Open-source office suite LibreOffice achieves a major milestone, reaching record-breaking download numbers and financial contributions from users.",
+      "source_url": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
+      "source_title": "Record number of downloads and donations for LibreOffice",
+      "slug": "2026-12-08-libreoffice-surges-with-record-downloads-and-financial-support",
+      "file": "posts/2026-12-08-libreoffice-surges-with-record-downloads-and-financial-support.md"
+    },
+    {
+      "title": "EU Chat Control Proposal Sparks Fresh Mass Surveillance Debates",
+      "date": "2026-12-08",
+      "tags": [
+        "eu",
+        "privacy",
+        "surveillance",
+        "policy"
+      ],
+      "summary": "The European Union faces renewed scrutiny as debates surround proposed Chat Control measures and potential mass surveillance initiatives.",
+      "source_url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "source_title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+      "slug": "2026-12-08-eu-chat-control-proposal-sparks-fresh-mass-surveillance-debates",
+      "file": "posts/2026-12-08-eu-chat-control-proposal-sparks-fresh-mass-surveillance-debates.md"
+    },
     {
       "title": "Vibecoding in the Field: AI Development Goes Mobile",
       "date": "2026-12-07",

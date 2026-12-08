@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-07T18:40:08Z</ns0:updated>
+  <ns0:updated>2026-12-08T17:48:56Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>LibreOffice Surges With Record Downloads and Financial Support</ns0:title>
+    <ns0:id>urn:uuid:124ea459e673bb6f85e65e3b6dcd54ae</ns0:id>
+    <ns0:link rel="alternate" href="https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/" />
+    <ns0:summary>Open-source office suite LibreOffice achieves a major milestone, reaching record-breaking download numbers and financial contributions from users.</ns0:summary>
+    <ns0:published>2026-12-08T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-08T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>EU Chat Control Proposal Sparks Fresh Mass Surveillance Debates</ns0:title>
+    <ns0:id>urn:uuid:d944addf850e8eb41149469a0cea0aab</ns0:id>
+    <ns0:link rel="alternate" href="https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance" />
+    <ns0:summary>The European Union faces renewed scrutiny as debates surround proposed Chat Control measures and potential mass surveillance initiatives.</ns0:summary>
+    <ns0:published>2026-12-08T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-08T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>Vibecoding in the Field: AI Development Goes Mobile</ns0:title>
     <ns0:id>urn:uuid:b784a7f853386cccf342f132017e1d5f</ns0:id>
