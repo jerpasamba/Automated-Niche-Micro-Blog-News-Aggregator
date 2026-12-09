@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-08T17:48:56Z</ns0:updated>
+  <ns0:updated>2026-12-09T20:06:46Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>LibreOffice Downloads Surge as Europe Shifts to Open Source Tech</ns0:title>
+    <ns0:id>urn:uuid:01b0ebc8bac26a5d68e0f96e9fec5fbd</ns0:id>
+    <ns0:link rel="alternate" href="https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394" />
+    <ns0:summary>European users are driving a massive surge in LibreOffice downloads and donations. The shift highlights growing momentum toward open-source software and tech sovereignty.</ns0:summary>
+    <ns0:published>2026-12-09T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-09T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>France Bill Proposes Five Years in Jail for Monero and Crypto Mixer Users</ns0:title>
+    <ns0:id>urn:uuid:211727f8c744e4a41c7709814ac6fbc0</ns0:id>
+    <ns0:link rel="alternate" href="https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s" />
+    <ns0:summary>A new French bill targets privacy-focused digital assets, proposing up to five years in prison for users of Monero and crypto mixers.</ns0:summary>
+    <ns0:published>2026-12-09T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-09T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>LibreOffice Surges With Record Downloads and Financial Support</ns0:title>
     <ns0:id>urn:uuid:124ea459e673bb6f85e65e3b6dcd54ae</ns0:id>
