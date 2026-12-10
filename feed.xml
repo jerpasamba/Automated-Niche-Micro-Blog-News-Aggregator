@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-09T20:06:46Z</ns0:updated>
+  <ns0:updated>2026-12-10T22:04:51Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Why Visualizing Code Structure Helps Developers Build Better</ns0:title>
+    <ns0:id>urn:uuid:7228f9bcd69a2508ee41bb043037baa6</ns0:id>
+    <ns0:link rel="alternate" href="https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot" />
+    <ns0:summary>Mapping out code visually offers a fresh perspective on software architecture. Here is why the developer community is talking about it.</ns0:summary>
+    <ns0:published>2026-12-10T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-10T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>GitLab Ships Prompt Injection Payload to Every Instance</ns0:title>
+    <ns0:id>urn:uuid:74e20e26798fd1b7b9c0ced8e828fc85</ns0:id>
+    <ns0:link rel="alternate" href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/" />
+    <ns0:summary>GitLab accidentally pushed a prompt injection vulnerability across every platform instance, highlighting new security challenges in AI developer tools.</ns0:summary>
+    <ns0:published>2026-12-10T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-10T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>LibreOffice Downloads Surge as Europe Shifts to Open Source Tech</ns0:title>
     <ns0:id>urn:uuid:01b0ebc8bac26a5d68e0f96e9fec5fbd</ns0:id>

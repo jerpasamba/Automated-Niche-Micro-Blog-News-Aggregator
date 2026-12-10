@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-12-09T20:06:46Z",
-  "count": 189,
+  "generated": "2026-12-10T22:04:51Z",
+  "count": 191,
   "posts": [
+    {
+      "title": "Why Visualizing Code Structure Helps Developers Build Better",
+      "date": "2026-12-10",
+      "tags": [
+        "coding",
+        "software",
+        "developer",
+        "tech"
+      ],
+      "summary": "Mapping out code visually offers a fresh perspective on software architecture. Here is why the developer community is talking about it.",
+      "source_url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "source_title": "Visualizing Code Helps a Lot",
+      "slug": "2026-12-10-why-visualizing-code-structure-helps-developers-build-better",
+      "file": "posts/2026-12-10-why-visualizing-code-structure-helps-developers-build-better.md"
+    },
+    {
+      "title": "GitLab Ships Prompt Injection Payload to Every Instance",
+      "date": "2026-12-10",
+      "tags": [
+        "gitlab",
+        "ai",
+        "security",
+        "devops"
+      ],
+      "summary": "GitLab accidentally pushed a prompt injection vulnerability across every platform instance, highlighting new security challenges in AI developer tools.",
+      "source_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "source_title": "GitLab Pushes a Prompt Injection to Every Instance",
+      "slug": "2026-12-10-gitlab-ships-prompt-injection-payload-to-every-instance",
+      "file": "posts/2026-12-10-gitlab-ships-prompt-injection-payload-to-every-instance.md"
+    },
     {
       "title": "LibreOffice Downloads Surge as Europe Shifts to Open Source Tech",
       "date": "2026-12-09",
