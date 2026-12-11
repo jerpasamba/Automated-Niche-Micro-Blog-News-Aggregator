@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-12-10T22:04:51Z",
-  "count": 191,
+  "generated": "2026-12-11T22:58:07Z",
+  "count": 193,
   "posts": [
+    {
+      "title": "Portable Markdown Arrives as a Modern PDF Alternative",
+      "date": "2026-12-11",
+      "tags": [
+        "markdown",
+        "pdf",
+        "documents",
+        "tools"
+      ],
+      "summary": "Portable Markdown offers a fresh text-based approach to document sharing, positioning itself as a lightweight alternative to traditional PDFs.",
+      "source_url": "https://portablemarkdown.com",
+      "source_title": "Portable Markdown – A PDF Alternative",
+      "slug": "2026-12-11-portable-markdown-arrives-as-a-modern-pdf-alternative",
+      "file": "posts/2026-12-11-portable-markdown-arrives-as-a-modern-pdf-alternative.md"
+    },
+    {
+      "title": "OpenAI GPT-6.3 Astra Nears Top Spot at Four Times Lower Cost",
+      "date": "2026-12-11",
+      "tags": [
+        "openai",
+        "ai",
+        "benchmarks",
+        "llm"
+      ],
+      "summary": "OpenAI's latest model GPT-6.3 Astra scores just one point behind Claude Fable 5.2 while cutting task costs by nearly 4x. Here is what it means for developers.",
+      "source_url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source_title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+      "slug": "2026-12-11-openai-gpt-63-astra-nears-top-spot-at-four-times-lower-cost",
+      "file": "posts/2026-12-11-openai-gpt-63-astra-nears-top-spot-at-four-times-lower-cost.md"
+    },
     {
       "title": "Why Visualizing Code Structure Helps Developers Build Better",
       "date": "2026-12-10",
