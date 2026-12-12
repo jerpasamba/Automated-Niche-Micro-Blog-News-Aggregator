@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-12-11T22:58:07Z",
-  "count": 193,
+  "generated": "2026-12-12T21:43:01Z",
+  "count": 195,
   "posts": [
+    {
+      "title": "Zinc Brings OCaml Bytecode CPU to FPGA Hardware",
+      "date": "2026-12-12",
+      "tags": [
+        "fpga",
+        "ocaml",
+        "hardware",
+        "cpu"
+      ],
+      "summary": "Zinc is a unique hardware project that implements an OCaml bytecode CPU directly on an FPGA chip, bridging language runtimes with custom silicon.",
+      "source_url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "source_title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "slug": "2026-12-12-zinc-brings-ocaml-bytecode-cpu-to-fpga-hardware",
+      "file": "posts/2026-12-12-zinc-brings-ocaml-bytecode-cpu-to-fpga-hardware.md"
+    },
+    {
+      "title": "Claude Ultra Tier Pricing Updated to 10x Pro Plan",
+      "date": "2026-12-12",
+      "tags": [
+        "ai",
+        "claude",
+        "pricing",
+        "news"
+      ],
+      "summary": "The Claude Ultra plan has updated its pricing structure, now positioned at 10x the cost of the Pro plan.",
+      "source_url": "https://claude.com/pricing",
+      "source_title": "Claude Ultra Plan now only 10x Pro",
+      "slug": "2026-12-12-claude-ultra-tier-pricing-updated-to-10x-pro-plan",
+      "file": "posts/2026-12-12-claude-ultra-tier-pricing-updated-to-10x-pro-plan.md"
+    },
     {
       "title": "Portable Markdown Arrives as a Modern PDF Alternative",
       "date": "2026-12-11",

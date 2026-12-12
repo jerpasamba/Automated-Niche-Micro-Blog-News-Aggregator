@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-11T22:58:07Z</ns0:updated>
+  <ns0:updated>2026-12-12T21:43:01Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Zinc Brings OCaml Bytecode CPU to FPGA Hardware</ns0:title>
+    <ns0:id>urn:uuid:8c3ded1daa981b3b7bffe120aab33cba</ns0:id>
+    <ns0:link rel="alternate" href="https://www.tunbury.org/2026/12/02/zinc-fpga/" />
+    <ns0:summary>Zinc is a unique hardware project that implements an OCaml bytecode CPU directly on an FPGA chip, bridging language runtimes with custom silicon.</ns0:summary>
+    <ns0:published>2026-12-12T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-12T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>Claude Ultra Tier Pricing Updated to 10x Pro Plan</ns0:title>
+    <ns0:id>urn:uuid:1498ea8cfaa0fdba4e27b4c7d4e6985f</ns0:id>
+    <ns0:link rel="alternate" href="https://claude.com/pricing" />
+    <ns0:summary>The Claude Ultra plan has updated its pricing structure, now positioned at 10x the cost of the Pro plan.</ns0:summary>
+    <ns0:published>2026-12-12T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-12T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>Portable Markdown Arrives as a Modern PDF Alternative</ns0:title>
     <ns0:id>urn:uuid:b9062b51ce990f45a089c42fda8e57d2</ns0:id>
