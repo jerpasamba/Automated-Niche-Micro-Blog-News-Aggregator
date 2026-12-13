@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-12-12T21:43:01Z",
-  "count": 195,
+  "generated": "2026-12-13T20:59:44Z",
+  "count": 197,
   "posts": [
+    {
+      "title": "Indie Builders Share Fresh Projects in Hacker News Monthly Thread",
+      "date": "2026-12-13",
+      "tags": [
+        "indie",
+        "hackers",
+        "community",
+        "projects"
+      ],
+      "summary": "The latest Hacker News check-in thread is open, giving indie hackers and developers a place to share what they are building and exploring.",
+      "source_url": "https://news.ycombinator.com/item?id=50880426",
+      "source_title": "Ask HN: What are you working on? (December 2026)",
+      "slug": "2026-12-13-indie-builders-share-fresh-projects-in-hacker-news-monthly-threa",
+      "file": "posts/2026-12-13-indie-builders-share-fresh-projects-in-hacker-news-monthly-threa.md"
+    },
+    {
+      "title": "Global Azure Outage Hits Cloud Infrastructure",
+      "date": "2026-12-13",
+      "tags": [
+        "azure",
+        "microsoft",
+        "outage",
+        "cloud"
+      ],
+      "summary": "Microsoft Azure is currently experiencing a global service outage affecting cloud operations worldwide. Here is the latest status update.",
+      "source_url": "https://azure.status.microsoft/en-us/status",
+      "source_title": "Global Azure Outage",
+      "slug": "2026-12-13-global-azure-outage-hits-cloud-infrastructure",
+      "file": "posts/2026-12-13-global-azure-outage-hits-cloud-infrastructure.md"
+    },
     {
       "title": "Zinc Brings OCaml Bytecode CPU to FPGA Hardware",
       "date": "2026-12-12",

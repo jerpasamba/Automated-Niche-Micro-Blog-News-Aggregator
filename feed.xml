@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-12T21:43:01Z</ns0:updated>
+  <ns0:updated>2026-12-13T20:59:44Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Indie Builders Share Fresh Projects in Hacker News Monthly Thread</ns0:title>
+    <ns0:id>urn:uuid:2784d1534b00b08a61bf9a6a3ec0ba9d</ns0:id>
+    <ns0:link rel="alternate" href="https://news.ycombinator.com/item?id=50880426" />
+    <ns0:summary>The latest Hacker News check-in thread is open, giving indie hackers and developers a place to share what they are building and exploring.</ns0:summary>
+    <ns0:published>2026-12-13T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-13T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>Global Azure Outage Hits Cloud Infrastructure</ns0:title>
+    <ns0:id>urn:uuid:85cc93319f3f8b4f32715a3da00dbde1</ns0:id>
+    <ns0:link rel="alternate" href="https://azure.status.microsoft/en-us/status" />
+    <ns0:summary>Microsoft Azure is currently experiencing a global service outage affecting cloud operations worldwide. Here is the latest status update.</ns0:summary>
+    <ns0:published>2026-12-13T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-13T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>Zinc Brings OCaml Bytecode CPU to FPGA Hardware</ns0:title>
     <ns0:id>urn:uuid:8c3ded1daa981b3b7bffe120aab33cba</ns0:id>
