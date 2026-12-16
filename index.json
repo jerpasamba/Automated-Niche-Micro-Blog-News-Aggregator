@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-12-15T00:49:14Z",
-  "count": 199,
+  "generated": "2026-12-16T16:56:27Z",
+  "count": 201,
   "posts": [
+    {
+      "title": "Ubiquiti Launches UniFi Remote and Hardware KVM",
+      "date": "2026-12-16",
+      "tags": [
+        "ubiquiti",
+        "hardware",
+        "networking",
+        "kvm"
+      ],
+      "summary": "Ubiquiti has officially unveiled UniFi Remote alongside a new Hardware KVM solution to expand its network ecosystem.",
+      "source_url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "source_title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "slug": "2026-12-16-ubiquiti-launches-unifi-remote-and-hardware-kvm",
+      "file": "posts/2026-12-16-ubiquiti-launches-unifi-remote-and-hardware-kvm.md"
+    },
+    {
+      "title": "OpenAI Explores Dynamic Weird Machine Programming",
+      "date": "2026-12-16",
+      "tags": [
+        "openai",
+        "ai",
+        "programming",
+        "tech"
+      ],
+      "summary": "OpenAI has published a new piece titled Dynamic Weird Machine Programming, drawing discussion in the developer community.",
+      "source_url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "source_title": "OpenAI: Dynamic Weird Machine Programming",
+      "slug": "2026-12-16-openai-explores-dynamic-weird-machine-programming",
+      "file": "posts/2026-12-16-openai-explores-dynamic-weird-machine-programming.md"
+    },
     {
       "title": "MIT Host Verifies Lean Mathematical Proofs Created With Claude",
       "date": "2026-12-15",

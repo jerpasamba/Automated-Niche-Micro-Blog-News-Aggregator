@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-15T00:49:14Z</ns0:updated>
+  <ns0:updated>2026-12-16T16:56:27Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Ubiquiti Launches UniFi Remote and Hardware KVM</ns0:title>
+    <ns0:id>urn:uuid:c5feae7a25cb35dea3987ba67f66e1dd</ns0:id>
+    <ns0:link rel="alternate" href="https://blog.ui.com/article/introducing-unifi-remote" />
+    <ns0:summary>Ubiquiti has officially unveiled UniFi Remote alongside a new Hardware KVM solution to expand its network ecosystem.</ns0:summary>
+    <ns0:published>2026-12-16T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-16T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>OpenAI Explores Dynamic Weird Machine Programming</ns0:title>
+    <ns0:id>urn:uuid:d2ba3d924e2aac2cce366ad0a981d829</ns0:id>
+    <ns0:link rel="alternate" href="https://openai.com/index/dynamic-weird-machine-programming/" />
+    <ns0:summary>OpenAI has published a new piece titled Dynamic Weird Machine Programming, drawing discussion in the developer community.</ns0:summary>
+    <ns0:published>2026-12-16T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-16T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>MIT Host Verifies Lean Mathematical Proofs Created With Claude</ns0:title>
     <ns0:id>urn:uuid:af9f0ad0df4732ee29e51cc05b8e590d</ns0:id>
