@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-12-16T16:56:27Z",
-  "count": 201,
+  "generated": "2026-12-17T12:34:49Z",
+  "count": 203,
   "posts": [
+    {
+      "title": "Are Scalable Cyber Attacks Threatening the Upcoming Holiday Season?",
+      "date": "2026-12-17",
+      "tags": [
+        "security",
+        "cybersecurity",
+        "tech",
+        "news"
+      ],
+      "summary": "Tech teams are voicing concerns over potential holiday cyber attacks as automated threats meet skeleton security staffing during Christmas.",
+      "source_url": "https://news.ycombinator.com/item?id=50933620",
+      "source_title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+      "slug": "2026-12-17-are-scalable-cyber-attacks-threatening-the-upcoming-holiday-seas",
+      "file": "posts/2026-12-17-are-scalable-cyber-attacks-threatening-the-upcoming-holiday-seas.md"
+    },
+    {
+      "title": "AI Guardrails Overreach: Opus 5.5 Flags Inquiry on Huawei GPUs for Local Models",
+      "date": "2026-12-17",
+      "tags": [
+        "ai",
+        "llm",
+        "hardware",
+        "safety"
+      ],
+      "summary": "An innocent query about setting up Huawei Atlas GPUs for local AI models unexpectedly triggered Opus 5.5's Frontier AI safety guardrails.",
+      "source_url": "https://news.ycombinator.com/item?id=50933107",
+      "source_title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "slug": "2026-12-17-ai-guardrails-overreach-opus-55-flags-inquiry-on-huawei-gpus-for",
+      "file": "posts/2026-12-17-ai-guardrails-overreach-opus-55-flags-inquiry-on-huawei-gpus-for.md"
+    },
     {
       "title": "Ubiquiti Launches UniFi Remote and Hardware KVM",
       "date": "2026-12-16",

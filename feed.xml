@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-16T16:56:27Z</ns0:updated>
+  <ns0:updated>2026-12-17T12:34:49Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Are Scalable Cyber Attacks Threatening the Upcoming Holiday Season?</ns0:title>
+    <ns0:id>urn:uuid:3d262ea985e03915a4dc794f3efd9d3a</ns0:id>
+    <ns0:link rel="alternate" href="https://news.ycombinator.com/item?id=50933620" />
+    <ns0:summary>Tech teams are voicing concerns over potential holiday cyber attacks as automated threats meet skeleton security staffing during Christmas.</ns0:summary>
+    <ns0:published>2026-12-17T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-17T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>AI Guardrails Overreach: Opus 5.5 Flags Inquiry on Huawei GPUs for Local Models</ns0:title>
+    <ns0:id>urn:uuid:9f03ef71d19b5924792af29b6c994b04</ns0:id>
+    <ns0:link rel="alternate" href="https://news.ycombinator.com/item?id=50933107" />
+    <ns0:summary>An innocent query about setting up Huawei Atlas GPUs for local AI models unexpectedly triggered Opus 5.5's Frontier AI safety guardrails.</ns0:summary>
+    <ns0:published>2026-12-17T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-17T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>Ubiquiti Launches UniFi Remote and Hardware KVM</ns0:title>
     <ns0:id>urn:uuid:c5feae7a25cb35dea3987ba67f66e1dd</ns0:id>
