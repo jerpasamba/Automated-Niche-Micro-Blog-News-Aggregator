@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-17T12:34:49Z</ns0:updated>
+  <ns0:updated>2026-12-18T12:19:35Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Germany Approves Mandatory ISP IP Address Retention</ns0:title>
+    <ns0:id>urn:uuid:d4ce5090058a0d1aa62e03f8a8ab7dd9</ns0:id>
+    <ns0:link rel="alternate" href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328" />
+    <ns0:summary>Germany has officially approved IP address retention requirements for internet service providers. Here is a quick look at the latest legislative update.</ns0:summary>
+    <ns0:published>2026-12-18T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-18T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>Fredrin Debuts as a Multiplayer Software Factory</ns0:title>
+    <ns0:id>urn:uuid:1d41a79d40cd19ecfa0da0b03caf6448</ns0:id>
+    <ns0:link rel="alternate" href="https://www.fredrin.com" />
+    <ns0:summary>Fredrin.com recently launched on Hacker News, introducing a multiplayer software factory concept designed for collaborative building.</ns0:summary>
+    <ns0:published>2026-12-18T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-18T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>Are Scalable Cyber Attacks Threatening the Upcoming Holiday Season?</ns0:title>
     <ns0:id>urn:uuid:3d262ea985e03915a4dc794f3efd9d3a</ns0:id>

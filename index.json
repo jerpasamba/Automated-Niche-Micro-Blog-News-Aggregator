@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-12-17T12:34:49Z",
-  "count": 203,
+  "generated": "2026-12-18T12:19:35Z",
+  "count": 205,
   "posts": [
+    {
+      "title": "Germany Approves Mandatory ISP IP Address Retention",
+      "date": "2026-12-18",
+      "tags": [
+        "privacy",
+        "germany",
+        "networking",
+        "policy"
+      ],
+      "summary": "Germany has officially approved IP address retention requirements for internet service providers. Here is a quick look at the latest legislative update.",
+      "source_url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "source_title": "IP address retention by ISPs approved in Germany",
+      "slug": "2026-12-18-germany-approves-mandatory-isp-ip-address-retention",
+      "file": "posts/2026-12-18-germany-approves-mandatory-isp-ip-address-retention.md"
+    },
+    {
+      "title": "Fredrin Debuts as a Multiplayer Software Factory",
+      "date": "2026-12-18",
+      "tags": [
+        "devtools",
+        "collaboration",
+        "software",
+        "launch"
+      ],
+      "summary": "Fredrin.com recently launched on Hacker News, introducing a multiplayer software factory concept designed for collaborative building.",
+      "source_url": "https://www.fredrin.com",
+      "source_title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+      "slug": "2026-12-18-fredrin-debuts-as-a-multiplayer-software-factory",
+      "file": "posts/2026-12-18-fredrin-debuts-as-a-multiplayer-software-factory.md"
+    },
     {
       "title": "Are Scalable Cyber Attacks Threatening the Upcoming Holiday Season?",
       "date": "2026-12-17",
