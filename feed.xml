@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-18T12:19:35Z</ns0:updated>
+  <ns0:updated>2026-12-19T11:44:25Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>ML News Brings Hacker News Style Aggregation to Machine Learning</ns0:title>
+    <ns0:id>urn:uuid:b0f3e93da10d61c25f3a20abc8115a4f</ns0:id>
+    <ns0:link rel="alternate" href="https://mlnews.fyi/" />
+    <ns0:summary>ML News uses automated agents to curate top machine learning papers, eval rankings, and simplified research guides into a single daily dashboard.</ns0:summary>
+    <ns0:published>2026-12-19T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-19T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>How to Support and Improve Open Source AI Models</ns0:title>
+    <ns0:id>urn:uuid:3e874de12a09c5eab7567cefcdc14e58</ns0:id>
+    <ns0:link rel="alternate" href="https://news.ycombinator.com/item?id=50960937" />
+    <ns0:summary>Following recent research restrictions from Anthropic, developers are turning their attention to open-source AI. Here is why the community is rallying behind open models.</ns0:summary>
+    <ns0:published>2026-12-19T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-19T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>Germany Approves Mandatory ISP IP Address Retention</ns0:title>
     <ns0:id>urn:uuid:d4ce5090058a0d1aa62e03f8a8ab7dd9</ns0:id>

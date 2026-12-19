@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-12-18T12:19:35Z",
-  "count": 205,
+  "generated": "2026-12-19T11:44:25Z",
+  "count": 207,
   "posts": [
+    {
+      "title": "ML News Brings Hacker News Style Aggregation to Machine Learning",
+      "date": "2026-12-19",
+      "tags": [
+        "ai",
+        "indiehackers",
+        "machinelearning",
+        "curation"
+      ],
+      "summary": "ML News uses automated agents to curate top machine learning papers, eval rankings, and simplified research guides into a single daily dashboard.",
+      "source_url": "https://mlnews.fyi/",
+      "source_title": "Show HN: ML News – Hacker News for machine learning related content",
+      "slug": "2026-12-19-ml-news-brings-hacker-news-style-aggregation-to-machine-learning",
+      "file": "posts/2026-12-19-ml-news-brings-hacker-news-style-aggregation-to-machine-learning.md"
+    },
+    {
+      "title": "How to Support and Improve Open Source AI Models",
+      "date": "2026-12-19",
+      "tags": [
+        "ai",
+        "opensource",
+        "tech",
+        "models"
+      ],
+      "summary": "Following recent research restrictions from Anthropic, developers are turning their attention to open-source AI. Here is why the community is rallying behind open models.",
+      "source_url": "https://news.ycombinator.com/item?id=50960937",
+      "source_title": "Ask HN: How can one help improve open models?",
+      "slug": "2026-12-19-how-to-support-and-improve-open-source-ai-models",
+      "file": "posts/2026-12-19-how-to-support-and-improve-open-source-ai-models.md"
+    },
     {
       "title": "Germany Approves Mandatory ISP IP Address Retention",
       "date": "2026-12-18",
