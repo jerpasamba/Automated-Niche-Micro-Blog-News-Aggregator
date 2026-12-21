@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-19T11:44:25Z</ns0:updated>
+  <ns0:updated>2026-12-21T14:33:01Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>OpenAI Unveils New Voyager Announcement</ns0:title>
+    <ns0:id>urn:uuid:79b7ebe8d2acb4820b309a3c9fb80ab4</ns0:id>
+    <ns0:link rel="alternate" href="https://openai.com/index/voyager/" />
+    <ns0:summary>OpenAI has officially announced Voyager, generating immediate interest across the artificial intelligence ecosystem.</ns0:summary>
+    <ns0:published>2026-12-21T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-21T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>Brain Quickly Adapts to Extra Robotic Digit in Cambridge Study</ns0:title>
+    <ns0:id>urn:uuid:c1b54e56472b9890c2a96bbedfa3e257</ns0:id>
+    <ns0:link rel="alternate" href="https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds" />
+    <ns0:summary>Researchers discovered the human brain can rapidly adjust to controlling an extra robotic thumb, unlocking new possibilities for augmentation tech.</ns0:summary>
+    <ns0:published>2026-12-21T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-21T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>ML News Brings Hacker News Style Aggregation to Machine Learning</ns0:title>
     <ns0:id>urn:uuid:b0f3e93da10d61c25f3a20abc8115a4f</ns0:id>
