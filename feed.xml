@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-22T13:37:29Z</ns0:updated>
+  <ns0:updated>2026-12-23T13:14:24Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>The Race to Build Completely Invisible Cochlear Implants</ns0:title>
+    <ns0:id>urn:uuid:96ac9b3af03b8a753e956c626c97e5e6</ns0:id>
+    <ns0:link rel="alternate" href="https://spectrum.ieee.org/fully-implantable-cochlear-implant-device" />
+    <ns0:summary>Tech companies are competing to develop fully implantable cochlear devices that disappear beneath the skin.</ns0:summary>
+    <ns0:published>2026-12-23T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-23T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>AI Helps Indie Developer Ship 15-Year-Old Retro Web Game Cubicles</ns0:title>
+    <ns0:id>urn:uuid:14c350845a8884cceca0784e48fd9254</ns0:id>
+    <ns0:link rel="alternate" href="https://karimmaassen.com/cubicles/" />
+    <ns0:summary>An indie developer just launched Cubicles, a retro-inspired web game originally designed 15 years ago that was finally brought to life using modern AI tools.</ns0:summary>
+    <ns0:published>2026-12-23T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-23T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>Hand-Crafted AI: Building a Language Model by Hand</ns0:title>
     <ns0:id>urn:uuid:ebf89c2b57a4d05345bf6e084f44ab5f</ns0:id>
