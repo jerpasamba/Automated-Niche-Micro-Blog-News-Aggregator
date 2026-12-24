@@ -3,9 +3,40 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-12-23T13:14:24Z",
-  "count": 213,
+  "generated": "2026-12-24T13:24:25Z",
+  "count": 215,
   "posts": [
+    {
+      "title": "Meta Smart Glasses Face Ban in Netherlands Legal Ruling",
+      "date": "2026-12-24",
+      "tags": [
+        "meta",
+        "hardware",
+        "europe",
+        "wearables"
+      ],
+      "summary": "A recent court ruling in the Netherlands has led to a ban on Meta smart glasses, marking a major regulatory hurdle for emerging wearable tech.",
+      "source_url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+      "source_title": "Meta Glasses Banned in the Netherlands",
+      "slug": "2026-12-24-meta-smart-glasses-face-ban-in-netherlands-legal-ruling",
+      "file": "posts/2026-12-24-meta-smart-glasses-face-ban-in-netherlands-legal-ruling.md"
+    },
+    {
+      "title": "Dutch Court Bans Meta Glasses Effective Immediately",
+      "date": "2026-12-24",
+      "tags": [
+        "meta",
+        "hardware",
+        "privacy",
+        "europe",
+        "tech"
+      ],
+      "summary": "A judge in the Netherlands has issued an immediate ban on Meta smart glasses following a successful court challenge by privacy advocates.",
+      "source_url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "source_title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "slug": "2026-12-24-dutch-court-bans-meta-glasses-effective-immediately",
+      "file": "posts/2026-12-24-dutch-court-bans-meta-glasses-effective-immediately.md"
+    },
     {
       "title": "The Race to Build Completely Invisible Cochlear Implants",
       "date": "2026-12-23",

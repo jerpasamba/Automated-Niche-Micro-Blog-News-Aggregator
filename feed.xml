@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-23T13:14:24Z</ns0:updated>
+  <ns0:updated>2026-12-24T13:24:25Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Meta Smart Glasses Face Ban in Netherlands Legal Ruling</ns0:title>
+    <ns0:id>urn:uuid:b59ff48f1114e1ec9965a6ebae348cbc</ns0:id>
+    <ns0:link rel="alternate" href="https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602" />
+    <ns0:summary>A recent court ruling in the Netherlands has led to a ban on Meta smart glasses, marking a major regulatory hurdle for emerging wearable tech.</ns0:summary>
+    <ns0:published>2026-12-24T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-24T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>Dutch Court Bans Meta Glasses Effective Immediately</ns0:title>
+    <ns0:id>urn:uuid:a1ffc34ca6546d79b4bd68c3bf65d9a0</ns0:id>
+    <ns0:link rel="alternate" href="https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct" />
+    <ns0:summary>A judge in the Netherlands has issued an immediate ban on Meta smart glasses following a successful court challenge by privacy advocates.</ns0:summary>
+    <ns0:published>2026-12-24T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-24T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>The Race to Build Completely Invisible Cochlear Implants</ns0:title>
     <ns0:id>urn:uuid:96ac9b3af03b8a753e956c626c97e5e6</ns0:id>
