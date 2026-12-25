@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-24T13:24:25Z</ns0:updated>
+  <ns0:updated>2026-12-25T13:13:12Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Open-Source Rust Engine Uses AI to Reward Unique Pixel Art Games</ns0:title>
+    <ns0:id>urn:uuid:a19504721912678f63d29b3522c1ac22</ns0:id>
+    <ns0:link rel="alternate" href="https://pixelart.studio/" />
+    <ns0:summary>Build pixel art games fast with Rust and Lua using this free open-source engine. Plus, an AI system automatically filters out clone projects to highlight originality.</ns0:summary>
+    <ns0:published>2026-12-25T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-25T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>CollectWise YC F24 Hiring Senior ML Infrastructure Engineer</ns0:title>
+    <ns0:id>urn:uuid:36f34eae38e04cd22fd71ea3cceae84f</ns0:id>
+    <ns0:link rel="alternate" href="https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure" />
+    <ns0:summary>Y Combinator F24 startup CollectWise is expanding its engineering team with an opening for a Senior Software Engineer in Machine Learning Infrastructure.</ns0:summary>
+    <ns0:published>2026-12-25T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-25T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>Meta Smart Glasses Face Ban in Netherlands Legal Ruling</ns0:title>
     <ns0:id>urn:uuid:b59ff48f1114e1ec9965a6ebae348cbc</ns0:id>
