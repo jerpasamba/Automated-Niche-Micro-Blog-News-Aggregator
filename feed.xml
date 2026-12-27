@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-26T12:35:18Z</ns0:updated>
+  <ns0:updated>2026-12-27T12:49:16Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Japan Names Gyurareru as Word of the Year for AI Job Loss</ns0:title>
+    <ns0:id>urn:uuid:84bd48470eb25725aad52786cae7a661</ns0:id>
+    <ns0:link rel="alternate" href="https://www.nippon.com/en/articles/-/58275" />
+    <ns0:summary>Japan has selected gyurareru as its word of the year, a brand-new term describing the experience of losing a job to artificial intelligence.</ns0:summary>
+    <ns0:published>2026-12-27T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-27T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>Asahi Linux Shares Progress Report 7.4</ns0:title>
+    <ns0:id>urn:uuid:a1ae9456b003cd59451d55f5f7f1d3e7</ns0:id>
+    <ns0:link rel="alternate" href="https://asahilinux.org/2026/12/progress-report-7-4/" />
+    <ns0:summary>The Asahi Linux project released Progress Report 7.4, offering the latest updates on bringing Linux natively to Apple Silicon.</ns0:summary>
+    <ns0:published>2026-12-27T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-27T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>London Facial Recognition Cameras Spark Fresh Privacy Debates</ns0:title>
     <ns0:id>urn:uuid:298398c3dff74bc0e671859c9d98bffb</ns0:id>

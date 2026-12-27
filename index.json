@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-12-26T12:35:18Z",
-  "count": 219,
+  "generated": "2026-12-27T12:49:16Z",
+  "count": 221,
   "posts": [
+    {
+      "title": "Japan Names Gyurareru as Word of the Year for AI Job Loss",
+      "date": "2026-12-27",
+      "tags": [
+        "ai",
+        "japan",
+        "tech",
+        "jobs"
+      ],
+      "summary": "Japan has selected gyurareru as its word of the year, a brand-new term describing the experience of losing a job to artificial intelligence.",
+      "source_url": "https://www.nippon.com/en/articles/-/58275",
+      "source_title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "slug": "2026-12-27-japan-names-gyurareru-as-word-of-the-year-for-ai-job-loss",
+      "file": "posts/2026-12-27-japan-names-gyurareru-as-word-of-the-year-for-ai-job-loss.md"
+    },
+    {
+      "title": "Asahi Linux Shares Progress Report 7.4",
+      "date": "2026-12-27",
+      "tags": [
+        "linux",
+        "opensource",
+        "asahi",
+        "tech"
+      ],
+      "summary": "The Asahi Linux project released Progress Report 7.4, offering the latest updates on bringing Linux natively to Apple Silicon.",
+      "source_url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "source_title": "Asahi Linux Progress Linux 7.4",
+      "slug": "2026-12-27-asahi-linux-shares-progress-report-74",
+      "file": "posts/2026-12-27-asahi-linux-shares-progress-report-74.md"
+    },
     {
       "title": "London Facial Recognition Cameras Spark Fresh Privacy Debates",
       "date": "2026-12-26",
