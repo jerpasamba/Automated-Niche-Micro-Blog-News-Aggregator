@@ -3,9 +3,40 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-12-27T12:49:16Z",
-  "count": 221,
+  "generated": "2026-12-28T15:56:31Z",
+  "count": 223,
   "posts": [
+    {
+      "title": "Hacking Starlink: Security Breakdown of SpaceX User Terminals",
+      "date": "2026-12-28",
+      "tags": [
+        "spacex",
+        "starlink",
+        "security",
+        "hardware"
+      ],
+      "summary": "Security researchers target satellite hardware in a featured 40c3 conference talk exploring SpaceX's Starlink user terminal security.",
+      "source_url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "source_title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "slug": "2026-12-28-hacking-starlink-security-breakdown-of-spacex-user-terminals",
+      "file": "posts/2026-12-28-hacking-starlink-security-breakdown-of-spacex-user-terminals.md"
+    },
+    {
+      "title": "FastAPI Adds Native Support for Model Context Protocol via FastMCP",
+      "date": "2026-12-28",
+      "tags": [
+        "fastapi",
+        "ai",
+        "mcp",
+        "python",
+        "developer"
+      ],
+      "summary": "Building AI integrations just got easier for Python developers. FastAPI has rolled out official support for MCP, powered under the hood by FastMCP.",
+      "source_url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "source_title": "FastAPI now supports MCP (powered by FastMCP)",
+      "slug": "2026-12-28-fastapi-adds-native-support-for-model-context-protocol-via-fastm",
+      "file": "posts/2026-12-28-fastapi-adds-native-support-for-model-context-protocol-via-fastm.md"
+    },
     {
       "title": "Japan Names Gyurareru as Word of the Year for AI Job Loss",
       "date": "2026-12-27",
