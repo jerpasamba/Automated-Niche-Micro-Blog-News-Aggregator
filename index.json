@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-12-28T15:56:31Z",
-  "count": 223,
+  "generated": "2026-12-29T14:40:27Z",
+  "count": 225,
   "posts": [
+    {
+      "title": "Lean Proof Claims Surface for Grand Riemann and Langlands Reciprocity",
+      "date": "2026-12-29",
+      "tags": [
+        "lean",
+        "opensource",
+        "software",
+        "math"
+      ],
+      "summary": "A new open-source GitHub repository presents claimed formal Lean proofs for major mathematical milestones, including the Grand Riemann Hypothesis.",
+      "source_url": "https://github.com/constantterm/gln/tree/main",
+      "source_title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "slug": "2026-12-29-lean-proof-claims-surface-for-grand-riemann-and-langlands-recipr",
+      "file": "posts/2026-12-29-lean-proof-claims-surface-for-grand-riemann-and-langlands-recipr.md"
+    },
+    {
+      "title": "Google Reports Unauthorized Copying of Gemini 4 AI Model Code",
+      "date": "2026-12-29",
+      "tags": [
+        "google",
+        "gemini",
+        "ai",
+        "security"
+      ],
+      "summary": "Google disclosed that an unauthorized attacker copied codebase material for Gemini 4 Hydrogen and Carbon from a testing environment.",
+      "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source_title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "slug": "2026-12-29-google-reports-unauthorized-copying-of-gemini-4-ai-model-code",
+      "file": "posts/2026-12-29-google-reports-unauthorized-copying-of-gemini-4-ai-model-code.md"
+    },
     {
       "title": "Hacking Starlink: Security Breakdown of SpaceX User Terminals",
       "date": "2026-12-28",
