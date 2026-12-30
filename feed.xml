@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-29T14:40:27Z</ns0:updated>
+  <ns0:updated>2026-12-30T13:47:54Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Why Some Websites Shut Down for Holiday Security</ns0:title>
+    <ns0:id>urn:uuid:cd2fa19daa938ae0d248899225601e43</ns0:id>
+    <ns0:link rel="alternate" href="https://www.adriankrebs.ch/blog/holiday-shutdowns/" />
+    <ns0:summary>Discover why certain web services completely turn off their servers during the holidays to protect against cyber threats while teams are away.</ns0:summary>
+    <ns0:published>2026-12-30T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-30T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>Formally Verified Wasm Compiler Delivers Speed and Trust</ns0:title>
+    <ns0:id>urn:uuid:9265405960a4a4257bfd419a2e9b4d2f</ns0:id>
+    <ns0:link rel="alternate" href="https://arxiv.org/abs/2612.42643" />
+    <ns0:summary>A new research paper introduces a fast, formally verified WebAssembly compiler built to deliver high performance alongside mathematically proven correctness.</ns0:summary>
+    <ns0:published>2026-12-30T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-30T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>Lean Proof Claims Surface for Grand Riemann and Langlands Reciprocity</ns0:title>
     <ns0:id>urn:uuid:10eaf42fc54360526dfe7eab765ef18b</ns0:id>

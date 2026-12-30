@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-12-29T14:40:27Z",
-  "count": 225,
+  "generated": "2026-12-30T13:47:54Z",
+  "count": 227,
   "posts": [
+    {
+      "title": "Why Some Websites Shut Down for Holiday Security",
+      "date": "2026-12-30",
+      "tags": [
+        "cybersecurity",
+        "tech",
+        "devops",
+        "security"
+      ],
+      "summary": "Discover why certain web services completely turn off their servers during the holidays to protect against cyber threats while teams are away.",
+      "source_url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "source_title": "Show HN: Websites that closed for the holidays for security reasons",
+      "slug": "2026-12-30-why-some-websites-shut-down-for-holiday-security",
+      "file": "posts/2026-12-30-why-some-websites-shut-down-for-holiday-security.md"
+    },
+    {
+      "title": "Formally Verified Wasm Compiler Delivers Speed and Trust",
+      "date": "2026-12-30",
+      "tags": [
+        "wasm",
+        "compiler",
+        "tech",
+        "verification"
+      ],
+      "summary": "A new research paper introduces a fast, formally verified WebAssembly compiler built to deliver high performance alongside mathematically proven correctness.",
+      "source_url": "https://arxiv.org/abs/2612.42643",
+      "source_title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "slug": "2026-12-30-formally-verified-wasm-compiler-delivers-speed-and-trust",
+      "file": "posts/2026-12-30-formally-verified-wasm-compiler-delivers-speed-and-trust.md"
+    },
     {
       "title": "Lean Proof Claims Surface for Grand Riemann and Langlands Reciprocity",
       "date": "2026-12-29",
