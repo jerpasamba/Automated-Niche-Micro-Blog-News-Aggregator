@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-30T13:47:54Z</ns0:updated>
+  <ns0:updated>2026-12-31T13:59:32Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>GNU Discourages LLM Generated Code in Official Packages</ns0:title>
+    <ns0:id>urn:uuid:da129debdbe7dac1f75f80460b5b3559</ns0:id>
+    <ns0:link rel="alternate" href="https://www.gnu.org/philosophy/tentative-no-llm-code.html" />
+    <ns0:summary>GNU issued tentative guidelines requesting maintainers to keep LLM-generated code out of official GNU software packages.</ns0:summary>
+    <ns0:published>2026-12-31T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-31T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>4chan Bans Real Explicit Content and AI Deepfakes</ns0:title>
+    <ns0:id>urn:uuid:0b27564edce41302e4810f3e868201d2</ns0:id>
+    <ns0:link rel="alternate" href="https://news.ycombinator.com/item?id=51131916" />
+    <ns0:summary>4chan has updated its global rules to ban all explicit media and AI-generated deepfakes depicting real people across the platform.</ns0:summary>
+    <ns0:published>2026-12-31T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-31T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>Why Some Websites Shut Down for Holiday Security</ns0:title>
     <ns0:id>urn:uuid:cd2fa19daa938ae0d248899225601e43</ns0:id>
