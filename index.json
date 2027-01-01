@@ -3,9 +3,39 @@
     "name": "NichePulse",
     "url": "https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/"
   },
-  "generated": "2026-12-31T13:59:32Z",
-  "count": 229,
+  "generated": "2027-01-01T14:40:00Z",
+  "count": 231,
   "posts": [
+    {
+      "title": "Streamline Web Testing Using Built-In Subdomains of Localhost",
+      "date": "2027-01-01",
+      "tags": [
+        "webdev",
+        "coding",
+        "indiehacker",
+        "tools"
+      ],
+      "summary": "Skip manual DNS hacks and hosts file edits. Learn how subdomains of localhost resolve automatically for easier local web development.",
+      "source_url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "source_title": "localhost has automatic subdomains",
+      "slug": "2027-01-01-streamline-web-testing-using-built-in-subdomains-of-localhost",
+      "file": "posts/2027-01-01-streamline-web-testing-using-built-in-subdomains-of-localhost.md"
+    },
+    {
+      "title": "Cadence Brings 12-Month Wall Calendar Planning to One Screen",
+      "date": "2027-01-01",
+      "tags": [
+        "productivity",
+        "calendar",
+        "indie",
+        "design"
+      ],
+      "summary": "Visualize your entire year without endlessly scrolling. Cadence brings the classic 12-month wall calendar layout directly to your monitor for seamless long-term tracking.",
+      "source_url": "https://github.com/ianchitdas/Cadence",
+      "source_title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "slug": "2027-01-01-cadence-brings-12-month-wall-calendar-planning-to-one-screen",
+      "file": "posts/2027-01-01-cadence-brings-12-month-wall-calendar-planning-to-one-screen.md"
+    },
     {
       "title": "GNU Discourages LLM Generated Code in Official Packages",
       "date": "2026-12-31",

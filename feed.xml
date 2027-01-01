@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2026-12-31T13:59:32Z</ns0:updated>
+  <ns0:updated>2027-01-01T14:40:00Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Streamline Web Testing Using Built-In Subdomains of Localhost</ns0:title>
+    <ns0:id>urn:uuid:27c40086a559a27c8e629692890eaa08</ns0:id>
+    <ns0:link rel="alternate" href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/" />
+    <ns0:summary>Skip manual DNS hacks and hosts file edits. Learn how subdomains of localhost resolve automatically for easier local web development.</ns0:summary>
+    <ns0:published>2027-01-01T00:00:00Z</ns0:published>
+    <ns0:updated>2027-01-01T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>Cadence Brings 12-Month Wall Calendar Planning to One Screen</ns0:title>
+    <ns0:id>urn:uuid:d9ed2f0eed4d14deedc1ca45b16909a6</ns0:id>
+    <ns0:link rel="alternate" href="https://github.com/ianchitdas/Cadence" />
+    <ns0:summary>Visualize your entire year without endlessly scrolling. Cadence brings the classic 12-month wall calendar layout directly to your monitor for seamless long-term tracking.</ns0:summary>
+    <ns0:published>2027-01-01T00:00:00Z</ns0:published>
+    <ns0:updated>2027-01-01T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>GNU Discourages LLM Generated Code in Official Packages</ns0:title>
     <ns0:id>urn:uuid:da129debdbe7dac1f75f80460b5b3559</ns0:id>
