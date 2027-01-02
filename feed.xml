@@ -2,8 +2,24 @@
 <ns0:feed xmlns:ns0="http://www.w3.org/2005/Atom">
   <ns0:title>NichePulse</ns0:title>
   <ns0:id>https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/</ns0:id>
-  <ns0:updated>2027-01-01T14:40:00Z</ns0:updated>
+  <ns0:updated>2027-01-02T13:21:16Z</ns0:updated>
   <ns0:link rel="self" href="https://watashiii5.github.io/Automated-Niche-Micro-Blog-News-Aggregator/feed.xml" />
+  <ns0:entry>
+    <ns0:title>Rethinking Computer Science Education in the Agentic AI Era</ns0:title>
+    <ns0:id>urn:uuid:528479331e43a8a9cf3457d653c62496</ns0:id>
+    <ns0:link rel="alternate" href="https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/" />
+    <ns0:summary>Autonomous AI agents are reshaping software development. Here is how educators are rethinking introductory programming for novice coders.</ns0:summary>
+    <ns0:published>2027-01-02T00:00:00Z</ns0:published>
+    <ns0:updated>2027-01-02T00:00:00Z</ns0:updated>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:title>PewDiePie Releases Ajax a Fine Tuned Qwen 3.5 9B AI Model</ns0:title>
+    <ns0:id>urn:uuid:7dd25cc82889aa473161684f011e5b57</ns0:id>
+    <ns0:link rel="alternate" href="https://data.pewdiepie.com/" />
+    <ns0:summary>Content creator PewDiePie has officially entered the open-source AI space with Ajax, a customized fine-tune of the Qwen 3.5 9B model.</ns0:summary>
+    <ns0:published>2027-01-02T00:00:00Z</ns0:published>
+    <ns0:updated>2027-01-02T00:00:00Z</ns0:updated>
+  </ns0:entry>
   <ns0:entry>
     <ns0:title>Streamline Web Testing Using Built-In Subdomains of Localhost</ns0:title>
     <ns0:id>urn:uuid:27c40086a559a27c8e629692890eaa08</ns0:id>
